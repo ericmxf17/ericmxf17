@@ -3,7 +3,7 @@
 <table align="right">
   <tr>
     <td align="center">
-      <img src="grebsters.png" width="168" alt="Four friends together at night"><br>
+      <img src="grebsters.png" width="132" alt="Four friends together at night"><br>
       <sub>grebs</sub>
     </td>
   </tr>
