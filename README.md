@@ -1,6 +1,6 @@
 # Hey, I'm Eric !
 
-<img align="right" src="icon.png" width="120">
+<img align="right" src="grebsters.png" width="120">
 
 i study applied math & cs @ [Brown](https://www.brown.edu/)
 
