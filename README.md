@@ -12,9 +12,7 @@ i study applied math & cs @ [Brown](https://www.brown.edu/)
 
 **previously**
 
-- built something on `platform` with **your achievement**
-- interned at `company` and built **something cool**
+- won best hardware hack @ jamhacks 10 with [icebox](https://github.com/ericmxf17/phone-box)
+- wrote a [paper] (https://www.linkedin.com/in/ericma2/overlay/1766463621138/single-media-viewer/?profileId=ACoAADNIzDQBwVbK0NT8WUXqE47ntq5Hga9gngI) on financial inclusion & developmental economics, accepted to and presented at the [Canadian Economics Association](https://www.economics.ca/) 60th annual meetings
 
-i like hobby one, hobby two, and hobby three!!
-
-[website](https://example.com) · [linkedin](https://example.com) · [x](https://example.com) · [email](mailto:you@example.com)
+[linkedin](https://www.linkedin.com/in/ericma2/) · [x](https://x.com/ericm88_) · [email](mailto:eric_ma1@brown.edu)
