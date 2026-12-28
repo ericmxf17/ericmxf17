@@ -2,12 +2,12 @@
 
 <img align="right" src="icon.png" width="120">
 
-i study applied math & cs @ [brown](https://www.brown.edu/)
+i study applied math & cs @ [Brown](https://www.brown.edu/)
 
 **currently**
 
-- swe intern @ [kyron medical](https://www.kyronmedical.com/), working with AI agents in healthcare
-- researching conversational AI & well-being @[ARIA @ Brown](https://aria.brown.edu/)
+- swe intern @ [Kyron Medical](https://www.kyronmedical.com/), working with AI agents in healthcare
+- researching conversational AI & well-being @ [ARIA (Brown)](https://aria.brown.edu/)
 - researching population-to-insured mortality translation @ [FolioX](https://folioassets.com/), funded by the [SOA](https://www.soa.org/)
 
 **previously**
