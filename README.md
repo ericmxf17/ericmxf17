@@ -9,7 +9,7 @@
   </tr>
 </table>
 
-i study applied math & cs @ [Brown](https://www.brown.edu/)
+i study applied math/cs @ [Brown](https://www.brown.edu/). interested in inference engineering, software development & startups! hit me up if you want to hoop, hit the gym, grab food, or rinse me in poker...
 
 **currently**
 
@@ -21,5 +21,7 @@ i study applied math & cs @ [Brown](https://www.brown.edu/)
 
 - won best hardware hack @ jamhacks 10 with [icebox](https://github.com/ericmxf17/phone-box)
 - wrote a [paper](https://github.com/ericmxf17/ericmxf17/releases/download/mobile-money-paper/Eric_Ma_Research_Paper.pdf) on financial inclusion & developmental economics, accepted to and presented at the [Canadian Economics Association](https://www.economics.ca/) 60th annual meetings
+
+i'm always down to chat about anything, so please reach out!
 
 [linkedin](https://www.linkedin.com/in/ericma2/) · [x](https://x.com/ericm88_) · [email](mailto:eric_ma1@brown.edu)
