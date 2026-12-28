@@ -6,8 +6,9 @@ i study applied math & cs @ [brown](https://www.brown.edu/)
 
 **currently**
 
-- swe intern @ 
-- researching conversational AI & well-being @[paper title](https://example.com) about something
+- swe intern @ [kyron medical](https://www.kyronmedical.com/), working with AI agents in healthcare
+- researching conversational AI & well-being @[ARIA @ Brown](https://aria.brown.edu/)
+- researching population-to-insured mortality translation @ [FolioX](https://folioassets.com/), funded by the [SOA](https://www.soa.org/)
 
 **previously**
 
