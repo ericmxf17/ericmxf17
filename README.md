@@ -13,6 +13,6 @@ i study applied math & cs @ [Brown](https://www.brown.edu/)
 **previously**
 
 - won best hardware hack @ jamhacks 10 with [icebox](https://github.com/ericmxf17/phone-box)
-- wrote a [paper] (https://www.linkedin.com/in/ericma2/overlay/1766463621138/single-media-viewer/?profileId=ACoAADNIzDQBwVbK0NT8WUXqE47ntq5Hga9gngI) on financial inclusion & developmental economics, accepted to and presented at the [Canadian Economics Association](https://www.economics.ca/) 60th annual meetings
+- wrote a [paper (PDF)](https://github.com/ericmxf17/ericmxf17/releases/download/mobile-money-paper/Eric_Ma_Research_Paper.pdf) on financial inclusion & developmental economics, accepted to and presented at the [Canadian Economics Association](https://www.economics.ca/) 60th annual meetings
 
 [linkedin](https://www.linkedin.com/in/ericma2/) · [x](https://x.com/ericm88_) · [email](mailto:eric_ma1@brown.edu)
