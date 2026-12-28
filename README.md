@@ -1,16 +1,19 @@
-## Hi there 👋
+# hi! i'm your name 👋
 
-<!--
-**ericmxf17/ericmxf17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" src="icon.png" width="120">
 
-Here are some ideas to get you started:
+i study [your major at your school](https://example.com). i'm into interest one & interest two.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**research**
+
+- worked on [project name](https://example.com) about something
+- wrote [paper title](https://example.com) about something
+
+**previously**
+
+- built something on `platform` with **your achievement**
+- interned at `company` and built **something cool**
+
+i like hobby one, hobby two, and hobby three!!
+
+[website](https://example.com) · [linkedin](https://example.com) · [x](https://example.com) · [email](mailto:you@example.com)
