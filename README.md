@@ -1,13 +1,13 @@
-# hi! i'm your name 👋
+# Hey, I'm Eric !
 
 <img align="right" src="icon.png" width="120">
 
-i study [your major at your school](https://example.com). i'm into interest one & interest two.
+i study applied math & cs @ [brown](https://www.brown.edu/)
 
-**research**
+**currently**
 
-- worked on [project name](https://example.com) about something
-- wrote [paper title](https://example.com) about something
+- swe intern @ 
+- researching conversational AI & well-being @[paper title](https://example.com) about something
 
 **previously**
 
