@@ -1,6 +1,13 @@
-# Hey, I'm Eric !
+# Hey, I'm Eric!
 
-<img align="right" src="grebsters.png" width="120">
+<table align="right">
+  <tr>
+    <td align="center">
+      <img src="grebsters.png" width="168" alt="Four friends together at night"><br>
+      <sub>grebs</sub>
+    </td>
+  </tr>
+</table>
 
 i study applied math & cs @ [Brown](https://www.brown.edu/)
 
